@@ -334,8 +334,9 @@ footer .brand{display:block;margin-bottom:.4rem}
   // их на эфир. Метку ставит ссылка из второго сообщения бота:
   //   src=sustavnaya — ролик 35 (лимфодренажная гимнастика),
   //   src=verhlica   — ролик 41 (тренировка «Верхняя часть лица»), добавлено 12.11,
-  //   src=hodba      — ролики 37 и 43 («Правильная ходьба»), добавлено 18.11.
-  var NO_OFFER = ['sustavnaya', 'verhlica', 'hodba'].indexOf(params.get('src')) !== -1;
+  //   src=hodba      — ролики 37 и 43 («Правильная ходьба»), добавлено 18.11,
+  //   src=dyhanie    — ролик 42 («Дыхательная тренировка»), добавлено 25.11.
+  var NO_OFFER = ['sustavnaya', 'verhlica', 'hodba', 'dyhanie'].indexOf(params.get('src')) !== -1;
 
   // Пинг приёмника при открытии страницы (fire-and-forget, как POST на /rezultaty/).
   // Приёмник /page-open умеет ровно одно: запустить блок «Оффер» 64015907
