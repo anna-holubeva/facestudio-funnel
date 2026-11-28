@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Массаж-перетирки против брылей и дряблой шеи — открытая тренировка 3 октября</title>
-<meta name="description" content="Бесплатная открытая тренировка Татьяны Дембовской в субботу, 3 октября, в 11:00 МСК. Массаж-перетирки для шеи, зоны под подбородком и брылей. Подарок сразу после записи.">
+<title>Бесплатный эфир 5 декабря · Татьяна Дембовская · Face Studio</title>
+<meta name="description" content="Бесплатный эфир Татьяны Дембовской в субботу, 5 декабря, в 18:00 по Мск. Подарок сразу после записи — тест на себе за 3 минуты.">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Массаж-перетирки против брылей и дряблой шеи">
-<meta property="og:description" content="Открытая тренировка 3 октября, 11:00 МСК. Бесплатно. Подарок сразу после записи.">
-<meta property="og:image" content="https://go.facestudio.online/efir/og.jpg">
+<!-- Превью ссылки (og) — после того как Анна выберет название (пт 27.11). Старая афиша og.jpg — от эфира 3.10, сюда не ставить. -->
+<meta property="og:title" content="Бесплатный эфир Татьяны Дембовской · 5 декабря, 18:00 по Мск">
+<meta property="og:description" content="Подарок сразу после записи — тест на себе за 3 минуты.">
 <link rel="preload" href="/fonts/golos-text-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/oswald-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
@@ -29,12 +29,13 @@ send('click',(b.getAttribute('data-cta')||b.getAttribute('data-link')||b.getAttr
 })();
 </script>
 <style>
-/* Face Studio · лендинг записи на открытую тренировку «Массаж-перетирки», 3.10.2026.
-   Три экрана, как у 29.08. Стиль — ключевой визуал анонса (kv-варианты/12-чистовик/чистовик_2):
-   светлый размытый кремово-розовый фон, Oswald капсом (графит + коралловый градиент),
-   голубая светящаяся плашка даты, объёмный подарок, лотос.
-   Голубой = действие и дата, коралл = смысл (брыли, шея).
-   Эргономика 55+: базовый кегль 18px, тап-цели ≥ 64px, контраст текста ≥ 4.5:1. */
+/* Face Studio · лендинг записи на бесплатный эфир 5.12.2026 (сб, 18:00 по Мск).
+   Тексты — «Запуск РУ-клуба 8»: AJTBD\запуск-декабрь-2026\тексты-запуска-5-12.md, раздел 1. Свёрстано Дизайном 5 (ночь на 27.11).
+   Вид и палитра — как у эфира 3.10 (прошлая версия страницы в git, коммит ebf9501):
+   светлый кремово-розовый фон, Oswald капсом (графит + коралл), синие кнопки записи.
+   Голубой/синий = действие, коралл = смысл. Эргономика 55+: базовый кегль 18px, тап-цели ≥ 60px, контраст ≥ 4.5:1.
+   Кнопки ведут на /efir/tg/ и /efir/vk/ — их НЕ трогаем: они уже ведут в блок «Ура» 2146051601 (Анна перепишет его под 5.12).
+   Слова «бот» на странице нет (правило запуска). */
 :root{
   --bg:#faf3f1;
   --bg-2:#f6ebe8;
@@ -49,7 +50,6 @@ send('click',(b.getAttribute('data-cta')||b.getAttribute('data-link')||b.getAttr
   --blue-1:#6cc4ff;
   --blue-2:#2f8fe8;
   --blue-ink:#0f4f8f;
-  --blue-glow:rgba(64,160,255,.55);
   --line:#f1dedb;
   --radius-lg:28px;--radius-md:20px;--radius-sm:16px;
   --shadow-card:0 18px 40px -22px rgba(120,60,60,.30);
@@ -78,15 +78,17 @@ section{padding-block:clamp(40px,5.5vw,72px)}
 .kicker{font-family:var(--f-display);font-weight:600;text-transform:uppercase;letter-spacing:.2em;
   font-size:clamp(.9rem,.3vw + .84rem,1rem);color:var(--ink-2)}
 .kicker i{font-style:normal;color:var(--coral-1);padding-inline:.35em}
-h1,h2{font-family:var(--f-display);font-weight:700;text-transform:uppercase;line-height:1.02;letter-spacing:.005em;color:var(--ink);text-wrap:balance}
-h1{font-size:clamp(2.2rem,4.6vw + .6rem,3.9rem);margin-top:.7rem}
-h1 .nw{white-space:nowrap}
+h1,h2{font-family:var(--f-display);font-weight:700;text-transform:uppercase;line-height:1.04;letter-spacing:.005em;color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(2.2rem,4.6vw + .6rem,3.9rem);margin-top:.7rem;overflow-wrap:break-word}
+/* длинное название (больше 60 знаков) — помельче, чтобы кнопки остались на первом экране телефона */
+h1.long{font-size:clamp(1.95rem,3.4vw + .7rem,3.3rem)}
+/* длинное название без двоеточия — ещё чуть мельче: на 360 px кнопки остаются на первом экране */
+h1.long.plain{font-size:clamp(1.7rem,3vw + .6rem,3rem)}
+/* часть названия после двоеточия — коралловый подзаголовок (скрипт под h1 делает это сам) */
+h1 .sub{display:block;margin-top:.32em;font-size:.6em;line-height:1.14;color:#e8566b;letter-spacing:.012em}
 h2{font-size:clamp(1.7rem,2.6vw + .9rem,2.6rem)}
-.accent{
-  display:block;
-  color:#e8566b;
-}
-.lead{color:var(--ink-2);font-size:clamp(1.05rem,.4vw + .96rem,1.2rem);line-height:1.55}
+.accent{color:#e8566b}
+h1 .accent{display:block}
 b,strong{font-weight:600;color:var(--ink)}
 
 /* дата — информация, не кнопка: тёмный текст + коралловая иконка календаря, без заливки.
@@ -94,11 +96,12 @@ b,strong{font-weight:600;color:var(--ink)}
 .date{
   display:inline-flex;align-items:center;gap:.55em;
   font-family:var(--f-display);font-weight:700;text-transform:uppercase;letter-spacing:.02em;
-  font-size:clamp(1.3rem,1.6vw + .95rem,1.95rem);line-height:1.15;color:var(--ink);
+  font-size:clamp(1.3rem,1vw + .95rem,1.6rem);line-height:1.15;color:var(--ink);
   padding:.3em 0;border-bottom:2px solid #f3c3c8;
 }
 .date svg{width:1.15em;height:1.15em;flex:none;color:#e8566b}
 .date i{font-style:normal;color:#e8566b}
+.date .nw{white-space:nowrap}
 
 /* ---------- шапка ---------- */
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:1em;padding-block:20px 0;font-size:.84rem}
@@ -107,14 +110,12 @@ b,strong{font-weight:600;color:var(--ink)}
 @media(max-width:560px){.topbar span{display:none}}
 
 /* ---------- экран 1 ---------- */
-/* Фото — главный герой экрана: Татьяна до бёдер, крупно. За ней плотный румяный круг
-   (эхо кораллового круга с афиши), без свечений. Круг, лотос и подпись привязаны к .fig. */
 .hero{position:relative;padding-block:clamp(20px,3.5vw,40px) clamp(40px,6vw,72px)}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"head photo" "body photo";column-gap:clamp(16px,2.5vw,40px);align-items:start}
 .h-head{grid-area:head;position:relative;z-index:2}
 .h-body{grid-area:body;position:relative;z-index:2}
 .h-photo{grid-area:photo;display:flex;justify-content:center;padding-top:clamp(0px,1.5vw,16px)}
-.hero .date{margin-top:1.3rem}
+.hero .date{margin-top:1.2rem}
 .h-body .cta{margin-top:1.4rem}
 
 .fig{position:relative;width:min(100%,460px);margin:0}
@@ -127,11 +128,17 @@ b,strong{font-weight:600;color:var(--ink)}
 
 @media(max-width:880px){
   .hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "photo" "body"}
-  .hero .date{display:flex;flex-wrap:wrap}
-  .h-photo{margin-top:.8rem;padding-top:0}
+  .h-photo{margin-top:1.1rem;padding-top:0}
   .fig{width:100%;max-width:420px}
   .fig .name{max-width:none;right:auto}
   .fig .lotus{display:none}
+}
+@media(max-width:420px){
+  .hero{padding-top:14px}
+  .hero .date{font-size:1.2rem;gap:.55em;margin-top:1rem}
+  /* на узком экране дата в две строки: день, под ним время — без точки на конце строки */
+  .date .nw{display:block}
+  .date i{display:none}
 }
 
 /* ---------- блок записи ---------- */
@@ -150,35 +157,52 @@ b,strong{font-weight:600;color:var(--ink)}
 .btn.vk:hover{background:#2653c7}
 .btn svg{width:26px;height:26px;flex:none}
 .btn:hover{transform:translateY(-2px)}
-.vk-word{margin-top:.8rem;font-size:1rem;line-height:1.5;color:var(--ink-2)}
-/* быстрые кнопки сразу под датой — только на телефоне, чтобы запись была на первом экране */
+.how{margin-top:.8rem;font-size:1rem;line-height:1.5;color:var(--ink-2)}
+/* подарок под датой */
 .gift-top{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:center;margin-top:1.1rem;max-width:34rem}
 .gift-top img{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(220,100,100,.25))}
 .gift-top p{font-size:1.06rem;line-height:1.45;color:var(--ink-2)}
 .gift-top b{color:var(--coral-ink);font-weight:700}
+/* быстрые кнопки сразу под подарком — только на телефоне, чтобы запись была на первом экране */
 .quick{display:none}
 @media(max-width:880px){
   .quick{display:block;margin-top:1rem}
   .quick .btns{grid-template-columns:1fr 1fr;gap:10px}
   .quick .btn{min-height:60px;font-size:1rem;padding:.7rem .6rem}
+  .quick .how{font-size:.95rem;margin-top:.6rem}
 }
-
+@media(max-width:420px){
+  .gift-top{gap:.7rem;margin-top:.9rem}
+  .gift-top img{width:56px;height:56px}
+  .gift-top p{font-size:1rem;line-height:1.42}
+}
 
 .gift{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center;margin-top:1.15rem;padding-top:1.1rem;border-top:1px solid var(--line)}
 .gift img{width:84px;height:84px;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(220,100,100,.25))}
 .gift .g-t{font-family:var(--f-display);font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--coral-ink);font-size:1.18rem;line-height:1.1}
 .gift p{font-size:.98rem;color:var(--ink-2);margin-top:.25rem;line-height:1.45}
 
-/* ---------- экран 2 ---------- */
+/* ---------- экран 2 · что будет на эфире ---------- */
 .soft{background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.25))}
 .steps{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:1.8rem}
+.steps li:last-child:nth-child(odd){grid-column:1/-1}
 @media(max-width:760px){.steps{grid-template-columns:1fr}}
 .steps li{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center;background:var(--card);border:1px solid var(--line);
   border-radius:var(--radius-md);padding:1.1rem 1.25rem;box-shadow:var(--shadow-row);font-size:1.06rem;line-height:1.45}
 .steps .n{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:1.3rem;color:#fff;
   background:linear-gradient(135deg,var(--coral-1),var(--coral-2));box-shadow:0 8px 16px -8px rgba(230,90,100,.8)}
 
-/* ---------- экран 3 ---------- */
+/* ---------- экран 3 · подарок ---------- */
+.present{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:clamp(18px,3vw,40px);align-items:center;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(20px,3vw,34px);box-shadow:var(--shadow-card);margin-top:1.6rem}
+.present .art{background:#fff7f5;border-radius:22px;aspect-ratio:1;overflow:hidden}
+.present .art img{width:100%;height:100%;object-fit:contain}
+.present h3{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(1.35rem,1.2vw + 1rem,1.8rem);letter-spacing:.02em;color:var(--ink);line-height:1.12}
+.present p{margin-top:.7rem;color:var(--ink-2);font-size:1.06rem;line-height:1.55}
+.present p b{color:var(--coral-ink);font-weight:700}
+@media(max-width:640px){.present{grid-template-columns:1fr}.present .art{max-width:300px;width:100%;margin-inline:auto}}
+
+/* ---------- экран 4 · кто ведёт + запись ---------- */
 .host{display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,3vw,32px);align-items:center;background:var(--card);border:1px solid var(--line);
   border-radius:var(--radius-lg);padding:clamp(20px,3vw,32px);box-shadow:var(--shadow-card);margin-top:1.6rem}
 .host .ava{width:clamp(96px,14vw,150px);aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--blush);box-shadow:0 0 0 6px #fff,0 0 0 8px var(--blush)}
@@ -191,8 +215,9 @@ b,strong{font-weight:600;color:var(--ink)}
 
 .final{text-align:center}
 .final .head{max-width:40rem;margin-inline:auto}
-.final .date{margin-top:1.1rem}
+.final .date{margin-top:2.2rem}
 .final .cta{max-width:640px;margin-inline:auto;margin-top:1.6rem;text-align:left}
+@media(max-width:420px){.final .date{font-size:1.2rem;gap:.45em}}
 
 footer{padding-block:32px 44px;color:var(--ink-soft);font-size:.95rem;text-align:center;border-top:1px solid var(--line)}
 footer a{color:var(--coral-ink)}
@@ -206,26 +231,36 @@ footer a{color:var(--coral-ink)}
 
 <header class="wrap topbar">
   <div class="brand">Face Studio</div>
-  <span>Открытая тренировка · бесплатно</span>
+  <span>Бесплатный эфир · 5 декабря</span>
 </header>
 
 <!-- ============ ЭКРАН 1 · анонс и запись ============ -->
 <section class="hero wrap">
   <div class="hero-grid">
     <div class="h-head">
-      <div class="kicker">Открытая тренировка<i>·</i>бесплатно</div>
-      <h1><span class="nw">Массаж-перетирки</span> <span class="accent">против брылей и&nbsp;дряблой шеи</span></h1>
-      <div class="date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span>Суббота, 3&nbsp;октября <i>·</i> 11:00&nbsp;МСК</span></div>
+      <div class="kicker">Бесплатный эфир</div>
+      <!-- ▼ НАЗВАНИЕ ЭФИРА — ровно одна строка ниже, обычным текстом (Анна выбирает пт 27.11 в 9:00).
+           Есть двоеточие — часть после него сама станет коралловым подзаголовком помельче.
+           Нет двоеточия — всё название крупно, графитом; выделить конец кораллом можно так (внутри той же строки):
+             Как ты хорошо <span class="accent">выглядишь!</span>
+           Длиннее 60 знаков — шрифт сам станет мельче. Проверено на 360 px до ~95 знаков. -->
+      <h1 id="nazvanie">План преображения к праздникам: как снова нравиться себе и собрать комплименты близких</h1>
+      <script>(function(){var h=document.getElementById('nazvanie'),t=h.textContent.replace(/\s+/g,' ').trim().replace(/(^|\s)([а-яё]{1,2})\s/gi,'$1$2\u00a0');
+        if(t.length>60)h.classList.add('long');
+        if(h.children.length)return;var i=t.indexOf(':');if(i<1||i>t.length-3){if(t.length>60)h.classList.add('plain');h.textContent=t;return;}
+        var s=document.createElement('span');s.className='sub';s.textContent=t.slice(i+1).trim();
+        h.textContent=t.slice(0,i+1)+' ';h.appendChild(s);})();</script>
+      <div class="date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span><span class="nw">Суббота, 5&nbsp;декабря</span> <i>·</i> <span class="nw">18:00 по&nbsp;Мск</span></span></div>
       <div class="gift-top">
         <img src="gift.webp" alt="" aria-hidden="true" width="480" height="480">
-        <p><b>Подарок сразу после записи</b> — 8-минутный «Массаж на каждый день» из моего клуба.
-        Открыт 72 часа: успеете сделать до эфира.</p>
+        <p><b>Подарок сразу после записи</b> — тест на&nbsp;себе за&nbsp;3&nbsp;минуты: узнаете, каким местам на&nbsp;лице сейчас больше всего нужна помощь.</p>
       </div>
       <div class="quick">
         <div class="btns">
           <a class="btn tg" href="/efir/tg/" data-cta="tg-top"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.04 15.47 8.7 20.2c.48 0 .69-.2.94-.45l2.26-2.16 4.68 3.43c.86.48 1.47.23 1.7-.79l3.08-14.43c.3-1.28-.46-1.78-1.3-1.47L1.68 9.63c-1.25.48-1.23 1.17-.21 1.48l4.72 1.47L17.1 6.03c.51-.34.98-.15.6.19z"/></svg>Телеграм</a>
           <a class="btn vk" href="/efir/vk/" data-cta="vk-top"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.16 17.72c-5.5 0-8.98-3.86-9.12-10.25h2.77c.1 4.7 2.24 6.7 3.87 7.1V7.47h2.63v3.94c1.55-.17 3.18-2.02 3.73-3.94h2.6a7.5 7.5 0 0 1-3.4 4.92 7.76 7.76 0 0 1 3.98 5.33h-2.87c-.5-1.62-1.98-2.88-4.04-3.08v3.08z"/></svg>ВКонтакте</a>
         </div>
+        <p class="how">Откроется чат — нажмите «Начать», и&nbsp;я&nbsp;вас запишу.</p>
       </div>
     </div>
 
@@ -239,8 +274,8 @@ footer a{color:var(--coral-ink)}
 
     <div class="h-body">
       <div class="cta">
-        <div class="cta-title">Записаться и получить напоминание</div>
-        <div class="cta-sub">Выберите, куда вам удобнее получить напоминание и ссылку на эфир.</div>
+        <div class="cta-title">Записаться на эфир</div>
+        <div class="cta-sub">Напоминание придёт туда, где вам удобнее.</div>
         <div class="btns">
           <a class="btn tg" href="/efir/tg/" data-cta="tg">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.04 15.47 8.7 20.2c.48 0 .69-.2.94-.45l2.26-2.16 4.68 3.43c.86.48 1.47.23 1.7-.79l3.08-14.43c.3-1.28-.46-1.78-1.3-1.47L1.68 9.63c-1.25.48-1.23 1.17-.21 1.48l4.72 1.47L17.1 6.03c.51-.34.98-.15.6.19z"/></svg>
@@ -251,30 +286,46 @@ footer a{color:var(--coral-ink)}
             Во ВКонтакте
           </a>
         </div>
-        <p class="vk-word">Откроется чат с ботом — нажмите «Начать», и я вас запишу.</p>
+        <p class="how">Откроется чат — нажмите «Начать», и&nbsp;я&nbsp;вас запишу.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ ЭКРАН 2 · что будем делать ============ -->
+<!-- ============ ЭКРАН 2 · что будет на эфире ============ -->
 <section class="soft">
   <div class="wrap">
-    <h2>Что будем <span class="accent" style="display:inline">делать</span></h2>
+    <h2>Что будет <span class="accent">на эфире</span></h2>
     <ul class="steps">
-      <li class="reveal"><span class="n">1</span><span>Найдём, где у вас копятся уплотнения — простым тестом, своими руками</span></li>
-      <li class="reveal"><span class="n">2</span><span>Разомнём шею и зону под подбородком</span></li>
-      <li class="reveal"><span class="n">3</span><span>Поработаем с брылями и линией подбородка</span></li>
-      <li class="reveal"><span class="n">4</span><span>Почувствуете лёгкость и свежесть — прямо на эфире</span></li>
+      <li class="reveal"><span class="n">1</span><span>Почему так трудно начать заниматься собой, хотя сохранённых роликов уже сотня. И&nbsp;почему дело точно не&nbsp;в&nbsp;лени.</span></li>
+      <li class="reveal"><span class="n">2</span><span>Что изменится уже к&nbsp;праздникам, а&nbsp;что&nbsp;— через пару месяцев. Покажу честный календарь перемен.</span></li>
+      <li class="reveal"><span class="n">3</span><span>Проверим ваши баллы из&nbsp;теста ещё раз&nbsp;— после практики.</span></li>
+      <li class="reveal"><span class="n">4</span><span>Сделаем вместе мягкую практику&nbsp;— сидя, без масла и&nbsp;подготовки.</span></li>
+      <li class="reveal"><span class="n">5</span><span>Истории моих учениц 60–80&nbsp;лет: что изменилось и&nbsp;кто первым заметил.</span></li>
     </ul>
   </div>
 </section>
 
-<!-- ============ ЭКРАН 3 · кто ведёт + запись ============ -->
-<section class="final">
+<!-- ============ ЭКРАН 3 · подарок ============ -->
+<section>
+  <div class="wrap">
+    <h2>Подарок <span class="accent">сразу после записи</span></h2>
+    <div class="present reveal">
+      <div class="art"><img src="test-art.svg" alt="" aria-hidden="true" width="600" height="600"></div>
+      <div>
+        <h3>Тест на&nbsp;себе за&nbsp;3&nbsp;минуты</h3>
+        <p>Понадобятся только ваши руки и&nbsp;зеркало: узнаете, где у&nbsp;вашего лица зажимы, и&nbsp;сделаете один мягкий приём для этой зоны.</p>
+        <p><b>Пришлю сразу, как запишетесь.</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЭКРАН 4 · кто ведёт + запись ============ -->
+<section class="final soft">
   <div class="wrap">
     <div class="head">
-      <h2>Кто <span class="accent" style="display:inline">ведёт</span></h2>
+      <h2>Кто <span class="accent">ведёт</span></h2>
     </div>
     <div class="host reveal" style="text-align:left">
       <div class="ava"><img src="tatiana-hero.webp" alt="Татьяна Дембовская" width="1180" height="1288"></div>
@@ -283,15 +334,14 @@ footer a{color:var(--coral-ink)}
         <p class="role">Косметолог-эстетист, тренер по естественному омоложению</p>
         <p>57 лет. Автор Face Studio, провела более 1000 живых тренировок.</p>
         <p>Когда-то сама прошла через уколы и нити — и нашла путь без них.</p>
-        <a class="rules" href="/rules/">У массажа есть противопоказания →</a>
       </div>
     </div>
 
-    <div class="date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span>Суббота, 3&nbsp;октября <i>·</i> 11:00&nbsp;МСК</span></div>
+    <div class="date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span><span class="nw">Суббота, 5&nbsp;декабря</span> <i>·</i> <span class="nw">18:00 по&nbsp;Мск</span></span></div>
 
     <div class="cta">
-      <div class="cta-title">Записаться и получить напоминание</div>
-      <div class="cta-sub">Напоминание и ссылка придут туда, где вам удобнее.</div>
+      <div class="cta-title">Записаться на эфир</div>
+      <div class="cta-sub">Напоминание придёт туда, где вам удобнее.</div>
       <div class="btns">
         <a class="btn tg" href="/efir/tg/" data-cta="tg">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.04 15.47 8.7 20.2c.48 0 .69-.2.94-.45l2.26-2.16 4.68 3.43c.86.48 1.47.23 1.7-.79l3.08-14.43c.3-1.28-.46-1.78-1.3-1.47L1.68 9.63c-1.25.48-1.23 1.17-.21 1.48l4.72 1.47L17.1 6.03c.51-.34.98-.15.6.19z"/></svg>
@@ -302,12 +352,12 @@ footer a{color:var(--coral-ink)}
           Во ВКонтакте
         </a>
       </div>
-      <p class="vk-word">Откроется чат с ботом — нажмите «Начать», и я вас запишу.</p>
+      <p class="how">Откроется чат — нажмите «Начать», и&nbsp;я&nbsp;вас запишу.</p>
       <div class="gift">
         <img src="gift.webp" alt="" aria-hidden="true" width="480" height="480">
         <div>
           <div class="g-t">Подарок сразу после записи</div>
-          <p>8-минутный «Массаж на каждый день» из моего клуба, открыт 72 часа.</p>
+          <p>Тест на себе за 3 минуты.</p>
         </div>
       </div>
     </div>
