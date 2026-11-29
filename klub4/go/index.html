@@ -3,64 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Эфир «Молодость не на один день» · Face Studio</title>
-<meta name="robots" content="noindex">
-<!-- Повтор эфира 31.10/01.11 (30.10). До END — сразу в чат, после — «Запись закрыта».
-     Собрано: запуск-октябрь-2026/повтор-klub4/собрать-переходники.py. Откат: git checkout d6897b5 -- klub4/ -->
+<title>Запись на эфир 5 декабря · Face Studio</title>
+<meta name="robots" content="noindex,nofollow">
+<!-- Запись на эфир 5.12.2026 из Telegram в один шаг — кнопка «Записаться на эфир» в письмах TG-5 (спецификация TG-5 через Запуск 8, 29.11).
+     Механика — октябрьская, как в коммите ddc6be3 (S16, 20.10): ?cid=&s=<подпись>&u=<метка>.
+     Нажатие пишется через club.facestudio.by/anketa/pv (p=/klub4/go/, ev=click, t=reg:<32 знака подписи>, cid, us=метка) →
+     tg_fast.py на сервере проверяет подпись и записывает в Salebot («202610_КЛУБ») → «Ура» в чате за секунды.
+     Без cid/подписи — путь через /efir/tg/ (start=efir0310_tg, блок «Ура» 2146051601; в октябре был /klub4/tg/, он теперь закрыт).
+     Остальное в klub4/ (index, tg, vk) не трогали. Прежняя версия (повтор 31.10/01.11, «Запись закрыта») — в git, коммит b019938.
+     Палитра — «Голубое сияние», как /efir/. Слова «бот» на странице нет. -->
 <script>
-(function(){var U='https://club.facestudio.by/anketa/pv',q=new URLSearchParams(location.search);
-function send(ev,t){try{var d=JSON.stringify({ev:ev,t:t||'',h:location.hostname,p:location.pathname,r:document.referrer,
-us:q.get('utm_source')||q.get('u')||'',um:q.get('utm_medium')||'',uc:q.get('utm_campaign')||'',cid:q.get('cid')||'',
-src:q.get('p')||q.get('ct')||'',w:screen.width});
+(function(){var q=new URLSearchParams(location.search),c=(q.get('cid')||'').replace(/\D/g,''),
+s=(q.get('s')||'').replace(/[^0-9a-f]/gi,'').slice(0,32),u=(q.get('u')||'').replace(/[^\w-]/g,'').slice(0,40);
+if(!c||s.length<32){location.replace('/efir/tg/'+(u?'?utm_source='+u:''));return}
+var U='https://club.facestudio.by/anketa/pv';
+try{var d=JSON.stringify({ev:'click',t:'reg:'+s,h:location.hostname,p:location.pathname,r:document.referrer,
+us:u,um:'',uc:'',cid:c,src:'',w:screen.width});
 if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([d],{type:'text/plain'}))))
-fetch(U,{method:'POST',body:d,keepalive:true,mode:'no-cors'})}catch(e){}}
-send('view');
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.btn,[data-cta]');if(!b)return;
-send('click',(b.getAttribute('data-cta')||'btn')+'@1')},true);
-// конец записи на повтор: вс 01.11 09:20 по Мск (06:20 UTC), чтение TG-5 в 09:30
-var END=Date.UTC(2026,10,1,6,20),u=(q.get('utm_source')||q.get('u')||'').replace(/[^\w-]/g,'').slice(0,40);
-window.OPEN=Date.now()<END;
-if(OPEN)location.replace('/klub4/tg/'+(u?'?utm_source='+u:''));
-})();
+fetch(U,{method:'POST',body:d,keepalive:true,mode:'no-cors'})}catch(e){}})();
 </script>
 <link rel="preload" href="/fonts/golos-text-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>
-:root{color-scheme:light;--bg:#f8f6fd;--card:#fff;--ink:#251a3d;--soft:#5b4b7d;
-      --line:rgba(122,99,201,.22);--a1:#ffd977;--a2:#f2b23e;--a-ink:#3d2c05}
-*{box-sizing:border-box;margin:0;padding:0}
-body{min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);
-     font-family:'Golos Text','Segoe UI',system-ui,sans-serif;font-size:17px;line-height:1.6;padding:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;
-      padding:clamp(26px,5vw,38px);max-width:30rem;text-align:center;
-      box-shadow:0 18px 40px -22px rgba(62,44,120,.35)}
-h1{font-size:1.3rem;line-height:1.25;margin-bottom:.7rem}
-p{color:var(--soft);margin-bottom:1.5rem}
-a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;
-      padding:1rem 1.8rem;border-radius:16px;text-decoration:none;font-weight:800;
-      letter-spacing:.02em;text-transform:uppercase;font-size:.95rem;color:var(--a-ink);
-      background:linear-gradient(180deg,var(--a1),var(--a2));
-      box-shadow:0 14px 28px -12px rgba(242,178,62,.6)}
-[hidden]{display:none!important}
+  :root{color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow-x:hidden;
+    background:
+      radial-gradient(420px 320px at 88% 6%, rgba(255,255,255,.8), transparent 62%),
+      radial-gradient(300px 220px at 98% 0%, rgba(255,223,150,.5), transparent 62%),
+      radial-gradient(700px 520px at -10% 100%, rgba(120,186,236,.55), transparent 62%),
+      linear-gradient(180deg,#bcdcf4 0%,#d3e8f8 60%,#e3f1fb 100%);
+    font-family:'Golos Text',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+    color:#16304f;padding:24px 16px}
+  .box{position:relative;z-index:2;text-align:center;max-width:380px;width:100%;background:#fff;border-radius:26px;padding:34px 24px 28px;
+    border:1px solid #c9dff0;box-shadow:0 0 0 6px rgba(255,255,255,.55),0 22px 48px -24px rgba(20,70,120,.45)}
+  h1{font-family:'Oswald','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em;
+    font-size:1.75rem;line-height:1.15;color:#16304f;margin:0 0 14px}
+  h1 .em{display:block;margin-top:8px;font-size:2.2rem;line-height:1}
+  p{font-size:1.12rem;line-height:1.55;color:#2e4866;margin:0 0 24px}
+  a.btn{display:flex;align-items:center;justify-content:center;gap:.6rem;width:100%;
+    min-height:60px;padding:0 24px;border-radius:16px;background:#1d8ecb;color:#fff;
+    font-weight:700;font-size:1.1rem;text-decoration:none;box-shadow:0 10px 22px -12px rgba(20,60,110,.7)}
+  a.btn svg{width:24px;height:24px;flex:none}
+  .small{font-size:.94rem;color:#4f6784;margin:20px 0 0}
+  .small a{color:#8a5d0d;font-weight:600}
+  .deco{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+  .deco span{position:absolute;transform:translate(-50%,-50%)}
+  .deco .fl{display:block;color:#fff;filter:drop-shadow(0 0 2px rgba(40,110,170,.55))}
+  .deco .sp{display:block;filter:drop-shadow(0 0 7px rgba(255,214,120,.9))}
 </style>
 </head>
 <body>
-  <div class="card" id="open">
-    <h1>Открываем Телеграм…</h1>
-    <p>Если ничего не произошло — нажмите кнопку.</p>
-    <a class="btn" id="go" href="/klub4/tg/" data-cta="open">Открыть в Телеграме</a>
-  </div>
-  <div class="card" id="closed" hidden>
-    <h1>Запись на тест-драйв закрыта</h1>
-    <p>Четыре дня прошли, тренировки больше не рассылаем. Но клуб работает: живые занятия
-    идут каждую неделю, и прийти можно в любой момент.</p>
-    <a class="btn" href="https://facestudio.by/" data-cta="club">Условия клуба</a>
-  </div>
+<div class="deco" id="deco" aria-hidden="true"></div>
+<main class="box">
+  <h1>Вы записаны на&nbsp;эфир 5&nbsp;декабря в&nbsp;18:00 по&nbsp;Мск <span class="em">💜</span></h1>
+  <p>Подарок уже ждёт вас в&nbsp;чате.</p>
+  <a class="btn" href="https://telegram.me/facestudio_club_bot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.04 15.47 8.7 20.2c.48 0 .69-.2.94-.45l2.26-2.16 4.68 3.43c.86.48 1.47.23 1.7-.79l3.08-14.43c.3-1.28-.46-1.78-1.3-1.47L1.97 11.4c-1.24.48-1.22 1.17-.21 1.48l4.63 1.44L17.15 7.5c.5-.33.96-.15.58.18"/></svg>Вернуться в чат</a>
+  <p class="small">Сообщение не пришло за минуту? <a href="https://telegram.me/facestudio_club_bot?start=efir0310_tg">Нажмите сюда</a> и затем «Запустить» внизу чата.</p>
+</main>
 <script>
-(function(){var q=new URLSearchParams(location.search),
-u=(q.get('utm_source')||q.get('u')||'').replace(/[^\w-]/g,'').slice(0,40);
-if(window.OPEN){document.getElementById('go').href='/klub4/tg/'+(u?'?utm_source='+u:'');}
-else{document.getElementById('open').hidden=true;document.getElementById('closed').hidden=false;}})();
+(function(){
+  function flake(s){var a='';for(var i=0;i<6;i++)a+='<g transform="rotate('+i*60+')"><path d="M0 0V-10M0-6.2l-2.8-2.6M0-6.2l2.8-2.6M0-2.8l-1.8-1.6M0-2.8l1.8-1.6"/></g>';
+    return '<svg viewBox="-12 -12 24 24" class="fl" style="width:'+s+'px;height:'+s+'px"><g fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round">'+a+'</g></svg>';}
+  function spark(s){return '<svg viewBox="-10 -10 20 20" class="sp" style="width:'+s+'px;height:'+s+'px"><path d="M0-10C.9-3 3-.9 10 0 3 .9.9 3 0 10-.9 3-3 .9-10 0-3-.9-.9-3 0-10Z" fill="url(#ngold)"/></svg>';}
+  // [тип, x %, y %, размер px, прозрачность] — по краям экрана, мимо карточки
+  var it=[['s',84,8,24,1],['f',70,5,20,.8],['s',93,20,12,.85],['f',12,10,22,.75],['s',22,4,10,.8],
+          ['f',90,88,26,.75],['s',10,90,16,.9],['f',6,60,14,.6],['s',95,60,12,.85]];
+  var h='<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="ngold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2c4"/><stop offset=".45" stop-color="#e9b949"/><stop offset="1" stop-color="#b8841f"/></linearGradient></defs></svg>';
+  it.forEach(function(x){h+='<span style="left:'+x[1]+'%;top:'+x[2]+'%;opacity:'+x[4]+'">'+(x[0]==='s'?spark(x[3]):flake(x[3]))+'</span>';});
+  document.getElementById('deco').innerHTML=h;
+})();
 </script>
 </body>
 </html>
