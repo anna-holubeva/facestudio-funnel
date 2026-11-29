@@ -9,13 +9,14 @@
      Механика — октябрьская, как в коммите ddc6be3 (S16, 20.10): ?cid=&s=<подпись>&u=<метка>.
      Нажатие пишется через club.facestudio.by/anketa/pv (p=/klub4/go/, ev=click, t=reg:<32 знака подписи>, cid, us=метка) →
      tg_fast.py на сервере проверяет подпись и записывает в Salebot («202610_КЛУБ») → «Ура» в чате за секунды.
-     Без cid/подписи — путь через /efir/tg/ (start=efir0310_tg, блок «Ура» 2146051601; в октябре был /klub4/tg/, он теперь закрыт).
+     Без cid/подписи и «Нажмите сюда» — через /efir/tg/?utm_source=klub4go (он ведёт на start=club4_tg, блок «Ура» 2146051601 — он же октябрьский «4 дня в клубе»);
+     метка klub4go видна в счётчике — так видно, если кнопка из писем где-то ломается (задание Запуска 8, 29.11).
      Остальное в klub4/ (index, tg, vk) не трогали. Прежняя версия (повтор 31.10/01.11, «Запись закрыта») — в git, коммит b019938.
      Палитра — «Голубое сияние», как /efir/. Слова «бот» на странице нет. -->
 <script>
 (function(){var q=new URLSearchParams(location.search),c=(q.get('cid')||'').replace(/\D/g,''),
 s=(q.get('s')||'').replace(/[^0-9a-f]/gi,'').slice(0,32),u=(q.get('u')||'').replace(/[^\w-]/g,'').slice(0,40);
-if(!c||s.length<32){location.replace('/efir/tg/'+(u?'?utm_source='+u:''));return}
+if(!c||s.length<32){location.replace('/efir/tg/?utm_source=klub4go');return}
 var U='https://club.facestudio.by/anketa/pv';
 try{var d=JSON.stringify({ev:'click',t:'reg:'+s,h:location.hostname,p:location.pathname,r:document.referrer,
 us:u,um:'',uc:'',cid:c,src:'',w:screen.width});
@@ -59,7 +60,7 @@ fetch(U,{method:'POST',body:d,keepalive:true,mode:'no-cors'})}catch(e){}})();
   <h1>Вы записаны на&nbsp;эфир 5&nbsp;декабря в&nbsp;18:00 по&nbsp;Мск <span class="em">💜</span></h1>
   <p>Подарок уже ждёт вас в&nbsp;чате.</p>
   <a class="btn" href="https://telegram.me/facestudio_club_bot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.04 15.47 8.7 20.2c.48 0 .69-.2.94-.45l2.26-2.16 4.68 3.43c.86.48 1.47.23 1.7-.79l3.08-14.43c.3-1.28-.46-1.78-1.3-1.47L1.97 11.4c-1.24.48-1.22 1.17-.21 1.48l4.63 1.44L17.15 7.5c.5-.33.96-.15.58.18"/></svg>Вернуться в чат</a>
-  <p class="small">Сообщение не пришло за минуту? <a href="https://telegram.me/facestudio_club_bot?start=efir0310_tg">Нажмите сюда</a> и затем «Запустить» внизу чата.</p>
+  <p class="small">Сообщение не пришло за минуту? <a href="/efir/tg/?utm_source=klub4go">Нажмите сюда</a> и затем «Запустить» внизу чата.</p>
 </main>
 <script>
 (function(){
