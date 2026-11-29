@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Бесплатный эфир 5 декабря · Татьяна Дембовская · Face Studio</title>
-<meta name="description" content="Бесплатный эфир Татьяны Дембовской в субботу, 5 декабря, в 18:00 по Мск. Подарок сразу после записи — тест на себе за 3 минуты.">
+<meta name="description" content="Бесплатный эфир Татьяны Дембовской в субботу, 5 декабря, в 18:00 по Мск. Подарок сразу после записи — тест на себе: шея, овал и зона под глазами.">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
-<!-- Превью ссылки (og): og-0512.jpg 1200×630 — название №1 (выбор Анны 28.11). Исходник: D:\FaceStudio\Дизайн\эфир-5-12-тест\og.html, node make.js og.
+<!-- Превью ссылки (og): og-0512b.jpg 1200×630 — название №1 (выбор Анны 28.11), палитра «Голубое сияние» 29.11; og-0512.jpg — прежняя розовая. Исходник: D:\FaceStudio\Дизайн\эфир-5-12-тест\og.html, node make.js og.
      Старая og.jpg — афиша эфира 3.10, не ставить. -->
-<meta property="og:image" content="https://go.facestudio.online/efir/og-0512.jpg">
+<meta property="og:image" content="https://go.facestudio.online/efir/og-0512b.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:title" content="Бесплатный эфир Татьяны Дембовской · 5 декабря, 18:00 по Мск">
-<meta property="og:description" content="Подарок сразу после записи — тест на себе за 3 минуты.">
+<meta property="og:description" content="Подарок сразу после записи — тест на себе: шея, овал и зона под глазами.">
 <link rel="preload" href="/fonts/golos-text-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/oswald-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<style>:root{color-scheme:light}body{margin:0;background:#faf3f1;color:#34313a}</style>
+<style>:root{color-scheme:light}body{margin:0;background:#cfe6f8;color:#16304f}</style>
 <!-- Посещаемость (без cookie, без IP): просмотр + клики по кнопкам -> club.facestudio.by/anketa/pv. Статистика: сверка базы/funnel_stats.py -->
 <script>
 (function(){var U='https://club.facestudio.by/anketa/pv',q=new URLSearchParams(location.search);
@@ -35,29 +35,30 @@ send('click',(b.getAttribute('data-cta')||b.getAttribute('data-link')||b.getAttr
 <style>
 /* Face Studio · лендинг записи на бесплатный эфир 5.12.2026 (сб, 18:00 по Мск).
    Тексты — «Запуск РУ-клуба 8»: AJTBD\запуск-декабрь-2026\тексты-запуска-5-12.md, раздел 1. Свёрстано Дизайном 5 (ночь на 27.11).
-   Вид и палитра — как у эфира 3.10 (прошлая версия страницы в git, коммит ebf9501):
-   светлый кремово-розовый фон, Oswald капсом (графит + коралл), синие кнопки записи.
-   Голубой/синий = действие, коралл = смысл. Эргономика 55+: базовый кегль 18px, тап-цели ≥ 60px, контраст ≥ 4.5:1.
+   Палитра — новогодняя «Голубое сияние» (выбор Анны 29.11 через Запуск 8: розовый с цветами был «больше на 8 Марта»):
+   голубой фон с мягким светом, белые снежинки и золотые искры (скрипт deco внизу), Oswald капсом (тёмно-синий + тёмное золото),
+   синие кнопки записи. Переменные --coral-* оставлены по имени, но теперь это ЗОЛОТО. Без розового, цветов и лотоса.
+   Синий = действие, золото = смысл. Эргономика 55+: базовый кегль 18px, тап-цели ≥ 60px, контраст ≥ 4.5:1.
    Кнопки ведут на /efir/tg/ и /efir/vk/ — их НЕ трогаем: они уже ведут в блок «Ура» 2146051601 (Анна перепишет его под 5.12).
    Слова «бот» на странице нет (правило запуска). */
 :root{
-  --bg:#faf3f1;
-  --bg-2:#f6ebe8;
+  --bg:#dcedf9;
+  --bg-2:#d3e8f7;
   --card:#fff;
-  --ink:#34313a;        /* графит заголовка */
-  --ink-2:#4a4550;
-  --ink-soft:#6b6470;
-  --coral-1:#f2667a;
-  --coral-2:#f58a6c;
-  --coral-ink:#c63d55;  /* коралл для мелкого текста, 4.6:1 на белом */
-  --blush:#fde6e4;
+  --ink:#16304f;        /* тёмно-синий заголовка */
+  --ink-2:#2e4866;
+  --ink-soft:#4f6784;
+  --coral-1:#c99a2e;
+  --coral-2:#e9c46a;
+  --coral-ink:#8a5d0d;  /* тёмное золото для мелкого текста, 5.7:1 на белом */
+  --blush:#d3e8f7;
   --blue-1:#6cc4ff;
   --blue-2:#2f8fe8;
   --blue-ink:#0f4f8f;
-  --line:#f1dedb;
+  --line:#c9dff0;
   --radius-lg:28px;--radius-md:20px;--radius-sm:16px;
-  --shadow-card:0 18px 40px -22px rgba(120,60,60,.30);
-  --shadow-row:0 10px 24px -14px rgba(120,60,60,.28);
+  --shadow-card:0 18px 40px -22px rgba(20,70,120,.35);
+  --shadow-row:0 10px 24px -14px rgba(20,70,120,.30);
   --f-display:'Oswald','Arial Narrow',sans-serif;
   --f-body:'Golos Text',-apple-system,'Segoe UI',sans-serif;
 }
@@ -67,10 +68,10 @@ body{
   font-family:var(--f-body);font-size:18px;line-height:1.6;color:var(--ink);
   -webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;overflow-x:hidden;
   background:
-    radial-gradient(900px 620px at 88% 4%, rgba(255,196,205,.55), transparent 62%),
-    radial-gradient(760px 520px at -6% 30%, rgba(255,226,210,.75), transparent 60%),
-    radial-gradient(700px 480px at 50% 100%, rgba(200,228,255,.35), transparent 62%),
-    var(--bg);
+    radial-gradient(520px 380px at 92% 4%, rgba(255,255,255,.75), transparent 62%),
+    radial-gradient(360px 260px at 98% 0%, rgba(255,223,150,.5), transparent 62%),
+    radial-gradient(900px 700px at -10% 30%, rgba(120,186,236,.55), transparent 62%),
+    linear-gradient(180deg,#bcdcf4 0,#cfe6f8 900px,#e3f1fb 1800px,#eef7fd 100%);
 }
 img{max-width:100%;height:auto;display:block}
 a{touch-action:manipulation}
@@ -88,23 +89,23 @@ h1{font-size:clamp(2.2rem,4.6vw + .6rem,3.9rem);margin-top:.7rem;overflow-wrap:b
 h1.long{font-size:clamp(1.95rem,3.4vw + .7rem,3.3rem)}
 /* длинное название без двоеточия — ещё чуть мельче: на 360 px кнопки остаются на первом экране */
 h1.long.plain{font-size:clamp(1.7rem,3vw + .6rem,3rem)}
-/* часть названия после двоеточия — коралловый подзаголовок (скрипт под h1 делает это сам) */
-h1 .sub{display:block;margin-top:.32em;font-size:.6em;line-height:1.14;color:#e8566b;letter-spacing:.012em}
+/* часть названия после двоеточия — золотой подзаголовок (скрипт под h1 делает это сам) */
+h1 .sub{display:block;margin-top:.32em;font-size:.6em;line-height:1.14;color:#8a5d0d;letter-spacing:.012em}
 h2{font-size:clamp(1.7rem,2.6vw + .9rem,2.6rem)}
-.accent{color:#e8566b}
+.accent{color:#8a5d0d}
 h1 .accent{display:block}
 b,strong{font-weight:600;color:var(--ink)}
 
-/* дата — информация, не кнопка: тёмный текст + коралловая иконка календаря, без заливки.
+/* дата — информация, не кнопка: тёмный текст + золотая иконка календаря, без заливки.
    Синий на странице — только у кнопок записи. */
 .date{
   display:inline-flex;align-items:center;gap:.55em;
   font-family:var(--f-display);font-weight:700;text-transform:uppercase;letter-spacing:.02em;
   font-size:clamp(1.3rem,1vw + .95rem,1.6rem);line-height:1.15;color:var(--ink);
-  padding:.3em 0;border-bottom:2px solid #f3c3c8;
+  padding:.3em 0;border-bottom:2px solid #e2b54c;
 }
-.date svg{width:1.15em;height:1.15em;flex:none;color:#e8566b}
-.date i{font-style:normal;color:#e8566b}
+.date svg{width:1.15em;height:1.15em;flex:none;color:#b5841d}
+.date i{font-style:normal;color:#b5841d}
 .date .nw{white-space:nowrap}
 
 /* ---------- шапка ---------- */
@@ -124,10 +125,11 @@ b,strong{font-weight:600;color:var(--ink)}
 
 .fig{position:relative;width:min(100%,460px);margin:0}
 .fig .tati{width:100%;height:auto;aspect-ratio:720/815;object-fit:cover;object-position:50% 20%;border-radius:32px;
-  box-shadow:0 30px 60px -34px rgba(120,60,60,.55)}
-.fig .lotus{position:absolute;z-index:2;width:34%;right:-10%;bottom:-6%;filter:drop-shadow(0 10px 16px rgba(180,80,100,.2))}
+  box-shadow:0 0 0 6px #fff,0 0 0 8px #e2b54c,0 30px 60px -28px rgba(20,70,120,.6)}
 .fig .name{position:absolute;z-index:3;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.94);border-radius:18px;padding:.7rem 1rem;
   font-size:1.02rem;font-weight:600;color:var(--ink);box-shadow:var(--shadow-row);line-height:1.3;max-width:70%}
+/* возраст на плашке (правка Анны 29.11): «Татьяна Дембовская, 57 лет»; где в строку не влезает — «57 лет» своей строкой над должностью */
+.fig .name .nm{white-space:nowrap}
 .fig .name small{display:block;font-weight:400;color:var(--ink-2);font-size:.92rem;margin-top:.15rem}
 
 @media(max-width:880px){
@@ -135,7 +137,6 @@ b,strong{font-weight:600;color:var(--ink)}
   .h-photo{margin-top:1.1rem;padding-top:0}
   .fig{width:100%;max-width:420px}
   .fig .name{max-width:none;right:auto}
-  .fig .lotus{display:none}
 }
 @media(max-width:420px){
   .hero{padding-top:14px}
@@ -164,7 +165,8 @@ b,strong{font-weight:600;color:var(--ink)}
 .how{margin-top:.8rem;font-size:1rem;line-height:1.5;color:var(--ink-2)}
 /* подарок под датой */
 .gift-top{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:center;margin-top:1.1rem;max-width:34rem}
-.gift-top img{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(220,100,100,.25))}
+/* коробка подарка gift.webp розовая — перекрашена в голубую фильтром */
+.gift-top img{width:72px;height:72px;object-fit:contain;filter:hue-rotate(185deg) saturate(.8) drop-shadow(0 8px 12px rgba(30,90,150,.3))}
 .gift-top p{font-size:1.06rem;line-height:1.45;color:var(--ink-2)}
 .gift-top b{color:var(--coral-ink);font-weight:700}
 /* быстрые кнопки сразу под подарком — только на телефоне, чтобы запись была на первом экране */
@@ -182,7 +184,7 @@ b,strong{font-weight:600;color:var(--ink)}
 }
 
 .gift{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center;margin-top:1.15rem;padding-top:1.1rem;border-top:1px solid var(--line)}
-.gift img{width:84px;height:84px;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(220,100,100,.25))}
+.gift img{width:84px;height:84px;object-fit:contain;filter:hue-rotate(185deg) saturate(.8) drop-shadow(0 8px 12px rgba(30,90,150,.3))}
 .gift .g-t{font-family:var(--f-display);font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--coral-ink);font-size:1.18rem;line-height:1.1}
 .gift p{font-size:.98rem;color:var(--ink-2);margin-top:.25rem;line-height:1.45}
 
@@ -193,14 +195,14 @@ b,strong{font-weight:600;color:var(--ink)}
 @media(max-width:760px){.steps{grid-template-columns:1fr}}
 .steps li{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center;background:var(--card);border:1px solid var(--line);
   border-radius:var(--radius-md);padding:1.1rem 1.25rem;box-shadow:var(--shadow-row);font-size:1.06rem;line-height:1.45}
-.steps .n{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:1.3rem;color:#fff;
-  background:linear-gradient(135deg,var(--coral-1),var(--coral-2));box-shadow:0 8px 16px -8px rgba(230,90,100,.8)}
+.steps .n{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:1.3rem;color:var(--ink);
+  background:linear-gradient(135deg,#f6dc93,#e2b54c);box-shadow:0 8px 16px -8px rgba(160,110,20,.7)}
 
 /* ---------- экран 3 · подарок ---------- */
 .present{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:clamp(18px,3vw,40px);align-items:center;background:var(--card);
   border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(20px,3vw,34px);box-shadow:var(--shadow-card);margin-top:1.6rem}
-.present .art{background:#fff7f5;border-radius:22px;aspect-ratio:1;overflow:hidden}
-.present .art img{width:100%;height:100%;object-fit:contain}
+.present .art{background:#eef6fc;border-radius:22px;aspect-ratio:1;overflow:hidden}
+.present .art img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .present h3{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(1.35rem,1.2vw + 1rem,1.8rem);letter-spacing:.02em;color:var(--ink);line-height:1.12}
 .present p{margin-top:.7rem;color:var(--ink-2);font-size:1.06rem;line-height:1.55}
 .present p b{color:var(--coral-ink);font-weight:700}
@@ -214,7 +216,7 @@ b,strong{font-weight:600;color:var(--ink)}
 .host h3{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:1.4rem;letter-spacing:.02em;color:var(--ink);line-height:1.15}
 .host p{margin-top:.5rem;color:var(--ink-2);font-size:1.02rem}
 .host .role{margin-top:.25rem;color:var(--coral-ink);font-weight:600}
-.host .rules{display:inline-block;margin-top:.8rem;font-size:.95rem;color:var(--coral-ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(198,61,85,.4)}
+.host .rules{display:inline-block;margin-top:.8rem;font-size:.95rem;color:var(--coral-ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(138,93,13,.4)}
 @media(max-width:560px){.host{grid-template-columns:1fr;text-align:center}.host .ava{margin-inline:auto}}
 
 .final{text-align:center}
@@ -228,6 +230,15 @@ footer a{color:var(--coral-ink)}
 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.on{opacity:1;transform:none}
+/* новогодние украшения первого экрана (скрипт deco внизу): слой под текстом, кликов не ловит */
+.deco{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;
+  background:radial-gradient(38px 38px at 88% 6%, rgba(255,255,255,.75), transparent 70%),
+    radial-gradient(26px 26px at 70% 22%, rgba(255,236,190,.7), transparent 70%),
+    radial-gradient(54px 54px at 96% 30%, rgba(255,255,255,.55), transparent 70%),
+    radial-gradient(30px 30px at 60% 4%, rgba(255,255,255,.6), transparent 70%),
+    radial-gradient(44px 44px at 84% 48%, rgba(255,240,200,.45), transparent 70%)}
+.deco .fl{color:#fff;display:block;filter:drop-shadow(0 0 2px rgba(40,110,170,.55))}
+.deco .sp{display:block;filter:drop-shadow(0 0 7px rgba(255,214,120,.9))}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.btn:hover{transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -257,7 +268,7 @@ footer a{color:var(--coral-ink)}
       <div class="date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span><span class="nw">Суббота, 5&nbsp;декабря</span> <i>·</i> <span class="nw">18:00 по&nbsp;Мск</span></span></div>
       <div class="gift-top">
         <img src="gift.webp" alt="" aria-hidden="true" width="480" height="480">
-        <p><b>Подарок сразу после записи</b> — тест на&nbsp;себе за&nbsp;3&nbsp;минуты: узнаете, каким местам на&nbsp;лице сейчас больше всего нужна помощь.</p>
+        <p><b>Подарок сразу после записи</b> — тест на&nbsp;себе: узнаете, каким местам на&nbsp;лице сейчас больше всего нужна помощь.</p>
       </div>
       <div class="quick">
         <div class="btns">
@@ -271,8 +282,7 @@ footer a{color:var(--coral-ink)}
     <div class="h-photo">
       <div class="fig">
         <img class="tati" src="tati-form.webp" alt="Татьяна Дембовская" width="720" height="815">
-        <img class="lotus" src="lotus.webp" alt="" aria-hidden="true" width="513" height="441">
-        <div class="name">Татьяна Дембовская<small>косметолог-эстетист, тренер по естественному омоложению</small></div>
+        <div class="name"><span class="nm">Татьяна Дембовская<span class="age"><i>, </i>57&nbsp;лет</span></span><small>косметолог-эстетист, тренер по естественному омоложению</small></div>
       </div>
     </div>
 
@@ -315,10 +325,10 @@ footer a{color:var(--coral-ink)}
   <div class="wrap">
     <h2>Подарок <span class="accent">сразу после записи</span></h2>
     <div class="present reveal">
-      <div class="art"><img src="test-art.svg" alt="" aria-hidden="true" width="600" height="600"></div>
+      <div class="art"><img src="test-kadr.jpg" alt="Татьяна показывает тест на себе: складочка под ключицей" width="640" height="640" loading="lazy"></div>
       <div>
-        <h3>Тест на&nbsp;себе за&nbsp;3&nbsp;минуты</h3>
-        <p>Понадобятся только ваши руки и&nbsp;зеркало: узнаете, где у&nbsp;вашего лица зажимы, и&nbsp;сделаете один мягкий приём для этой зоны.</p>
+        <h3>Тест на&nbsp;себе</h3>
+        <p>Вместе проверим три зоны&nbsp;— шею, овал и&nbsp;зону под глазами. Понадобятся только ваши руки: узнаете, где ткани зажаты и&nbsp;каким местам на&nbsp;лице сейчас больше всего нужна помощь.</p>
         <p><b>Пришлю сразу, как запишетесь.</b></p>
       </div>
     </div>
@@ -361,7 +371,7 @@ footer a{color:var(--coral-ink)}
         <img src="gift.webp" alt="" aria-hidden="true" width="480" height="480">
         <div>
           <div class="g-t">Подарок сразу после записи</div>
-          <p>Тест на себе за 3 минуты.</p>
+          <p>Тест на&nbsp;себе: шея, овал и&nbsp;зона под глазами.</p>
         </div>
       </div>
     </div>
@@ -379,6 +389,38 @@ footer a{color:var(--coral-ink)}
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return;}
   var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px',threshold:.12});
   els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+// Новогодние украшения первого экрана /efir/: снежинки (линия) и золотые искры. Подключается в конце страницы.
+// Слой .deco — под текстом (z-index 1), кликов не ловит, aria-hidden. Позиции в % от .hero, отдельно для телефона и компьютера.
+(function () {
+  var hero = document.querySelector('.hero'); if (!hero) return;
+  function flake(s) {
+    var a = '';
+    for (var i = 0; i < 6; i++) a += '<g transform="rotate(' + i * 60 + ')"><path d="M0 0V-10M0-6.2l-2.8-2.6M0-6.2l2.8-2.6M0-2.8l-1.8-1.6M0-2.8l1.8-1.6"/></g>';
+    return '<svg viewBox="-12 -12 24 24" class="fl" style="width:' + s + 'px;height:' + s + 'px"><g fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round">' + a + '</g></svg>';
+  }
+  function spark(s) {
+    return '<svg viewBox="-10 -10 20 20" class="sp" style="width:' + s + 'px;height:' + s + 'px"><path d="M0-10C.9-3 3-.9 10 0 3 .9.9 3 0 10-.9 3-3 .9-10 0-3-.9-.9-3 0-10Z" fill="url(#ngold)"/></svg>';
+  }
+  var phone = innerWidth <= 880;
+  // [тип s=искра f=снежинка, x %, y (телефон — px от верха .hero, компьютер — %), размер px, прозрачность]
+  var items = phone ? [
+    ['s', 86, 8, 24, 1], ['f', 72, 2, 22, .8], ['s', 95, 66, 12, .85], ['f', 95.5, 168, 22, .7], ['s', 80, 124, 10, .9],
+    ['s', 95, 330, 14, .9], ['s', 60, 26, 9, .75], ['f', 93, 212, 16, .6]
+  ] : [
+    ['s', 46, 6, 26, 1], ['f', 40, 1, 22, .7], ['s', 51.5, 40, 12, .85], ['f', 95, 14, 30, .6], ['s', 96, 52, 14, .85],
+    ['f', 97, 80, 20, .55], ['s', 52, 66, 10, .85], ['f', 60, 2, 20, .5]
+  ];
+  var html = '<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="ngold" x1="0" y1="0" x2="1" y2="1">' +
+    '<stop offset="0" stop-color="#fff2c4"/><stop offset=".45" stop-color="#e9b949"/><stop offset="1" stop-color="#b8841f"/></linearGradient></defs></svg>';
+  items.forEach(function (it) {
+    var top = phone ? it[2] + 'px' : it[2] + '%';
+    html += '<span style="position:absolute;left:' + it[1] + '%;top:' + top + ';opacity:' + it[4] + ';transform:translate(-50%,0)">' + (it[0] === 's' ? spark(it[3]) : flake(it[3])) + '</span>';
+  });
+  var d = document.createElement('div'); d.className = 'deco'; d.setAttribute('aria-hidden', 'true'); d.innerHTML = html;
+  hero.insertBefore(d, hero.firstChild);
 })();
 </script>
 </body>

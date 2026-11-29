@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Тест на себе за 3 минуты · Face Studio</title>
+<title>Тест на себе · Face Studio</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="preload" href="/fonts/golos-text-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/oswald-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<style>:root{color-scheme:light}body{margin:0;background:#faf3f1;color:#34313a}</style>
+<style>:root{color-scheme:light}body{margin:0;background:#cfe6f8;color:#16304f}</style>
 
 <!-- Посещаемость (без cookie, без IP): просмотр + клики -> club.facestudio.by/anketa/pv. Статистика: сверка базы/funnel_stats.py
      Как на страницах подарков, плюс одно: если Salebot не подставил переменную и в ссылке буквально «#{client_id}»,
-     cid/ct уходят пустыми (страница при этом открывается как обычно). -->
+     cid/ct уходят пустыми (страница при этом открывается как обычно). Клик по итогу считается: data-cta="itog-3-4" и т. д. -->
 <script>
 (function(){var U='https://club.facestudio.by/anketa/pv',q=new URLSearchParams(location.search);
 function v(k){var x=q.get(k)||'';return /[#{}]/.test(x)?'':x}
@@ -29,26 +29,27 @@ send('click',(b.getAttribute('data-cta')||b.id||'btn')+'@'+(all.indexOf(b)+1))},
 </script>
 
 <style>
-/* Face Studio · ПОДАРОК при записи на эфир 5.12.2026: «Тест на себе за 3 минуты».
-   Задача «Запуск РУ-клуба 8» (ночь на пт 27.11). Тексты карточек — дословно из
-   AJTBD\запуск-декабрь-2026\тексты-запуска-5-12.md, раздел 4 (правит Запуск 8).
+/* Face Studio · ПОДАРОК при записи на эфир 5.12.2026: «Тест на себе» — видео Татьяны (бывшая «экспресс-диагностика»):
+   три зоны — шея, овал, зона под глазами, баллы 1–3, сумма 3–9 и итог по нажатию. Решение Анны 29.11.
+   Задача «Запуск РУ-клуба 8». Тексты — дословно из AJTBD\запуск-декабрь-2026\тексты-запуска-5-12.md, раздел 4 (правит Запуск 8).
+   Прежняя версия «Тест на себе за 3 минуты» (4 шага со щепоткой) — D:\FaceStudio\Дизайн\эфир-5-12-тест\_архив-щепотка\.
 
    КТО СЮДА ПОПАДАЕТ. Только записавшиеся: ссылку присылает блок «Ура» (Salebot 2146051601, его собирает Анна),
    вид ссылки /test/?cid=#{client_id}&ct=#{client_type}. С /efir/ сюда ссылок нет.
    Открывается и без ?cid=&ct=, и с неподставленным «#{client_id}».
 
-   ВИДЕО. Татьяна снимает 27.11. Пока строка KINESCOPE_ID пустая, блока с видео на странице нет.
+   ВИДЕО. Пока строка KINESCOPE_ID пустая, блока с видео на странице нет.
    Появится id в Kinescope — вписать его в KINESCOPE_ID (одна строка ниже, в <body>), больше ничего не менять.
 
-   Палитра — как у /efir/ (крем-розовый, графит, коралл). Иллюстрации — линейные, нарисованы вручную
-   (D:\FaceStudio\Дизайн\эфир-5-12-тест\art.py), лицо условное, НЕ Татьяна.
-   Страница собирается из D:\FaceStudio\Дизайн\эфир-5-12-тест\test-page.html скриптом build_test.py (вшивает SVG).
+   Палитра — как у /efir/ «Голубое сияние» (29.11): голубой фон, тёмно-синий + тёмное золото, синие акценты.
+   Итоги — <details>: раскрываются по нажатию без скрипта, работают и с выключенным JS.
+   Страница собирается из D:\FaceStudio\Дизайн\эфир-5-12-тест\test-page.html скриптом build_test.py.
    ⚠️ ССЫЛКИ НА КЛУБ НЕТ. Слова «бот» нет. */
 :root{
-  --bg:#faf3f1;--card:#fff;--ink:#34313a;--ink-2:#4a4550;--ink-soft:#6b6470;
-  --coral:#e8566b;--coral-1:#f2667a;--coral-2:#f58a6c;--coral-ink:#c63d55;--blush:#fde6e4;--line:#f1dedb;
+  --card:#fff;--ink:#16304f;--ink-2:#2e4866;--ink-soft:#4f6784;
+  --gold:#e2b54c;--gold-ink:#8a5d0d;--line:#c9dff0;--soft:#f3f8fd;
   --radius-lg:28px;--radius-md:20px;
-  --shadow-card:0 18px 40px -22px rgba(120,60,60,.30);
+  --shadow-card:0 18px 40px -22px rgba(20,70,120,.35);
   --f-display:'Oswald','Arial Narrow',sans-serif;
   --f-body:'Golos Text',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
 }
@@ -57,10 +58,10 @@ html{scroll-behavior:smooth;overflow-x:hidden}
 body{font-family:var(--f-body);font-size:18px;line-height:1.6;color:var(--ink);overflow-x:hidden;max-width:100%;
   -webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;
   background:
-    radial-gradient(900px 620px at 88% 2%, rgba(255,196,205,.55), transparent 62%),
-    radial-gradient(760px 520px at -6% 28%, rgba(255,226,210,.75), transparent 60%),
-    radial-gradient(700px 480px at 50% 100%, rgba(200,228,255,.35), transparent 62%),
-    var(--bg);}
+    radial-gradient(520px 380px at 92% 2%, rgba(255,255,255,.75), transparent 62%),
+    radial-gradient(360px 260px at 98% 0%, rgba(255,223,150,.45), transparent 62%),
+    radial-gradient(900px 700px at -10% 30%, rgba(120,186,236,.5), transparent 62%),
+    linear-gradient(180deg,#bcdcf4 0,#cfe6f8 700px,#e3f1fb 1600px,#eef7fd 100%);}
 img,svg{max-width:100%;height:auto;display:block}
 :focus-visible{outline:3px solid #2f8fe8;outline-offset:3px;border-radius:8px}
 .wrap{max-width:820px;margin-inline:auto;padding-inline:clamp(16px,4vw,28px)}
@@ -69,67 +70,69 @@ img,svg{max-width:100%;height:auto;display:block}
 .brand{font-family:var(--f-display);font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-2)}
 .topbar span{color:var(--ink-soft)}
 
-.hero{padding-block:clamp(16px,3vw,30px) 4px}
-.kicker{display:inline-flex;align-items:center;gap:.45em;background:var(--card);border:1px solid #f6d3d6;
+.hero{position:relative;padding-block:clamp(16px,3vw,30px) 4px}
+.kicker{display:inline-flex;align-items:center;gap:.45em;background:var(--card);border:1px solid #ecd59c;
   border-radius:999px;padding:.5em 1.1em;font-family:var(--f-display);font-weight:600;text-transform:uppercase;
-  letter-spacing:.14em;font-size:clamp(.78rem,.25vw + .74rem,.9rem);color:var(--coral-ink);
-  box-shadow:0 10px 26px -16px rgba(198,61,85,.35)}
+  letter-spacing:.14em;font-size:clamp(.78rem,.25vw + .74rem,.9rem);color:var(--gold-ink);
+  box-shadow:0 10px 26px -16px rgba(20,70,120,.4)}
 h1,h2{font-family:var(--f-display);font-weight:700;text-transform:uppercase;line-height:1.05;color:var(--ink);text-wrap:balance}
-h1{font-size:clamp(2.1rem,3.6vw + .9rem,3.3rem);margin-top:.7rem}
-h1 .accent{display:block;color:var(--coral)}
-h2{font-size:clamp(1.3rem,1.3vw + .95rem,1.7rem)}
-.lead{color:var(--ink-2);font-size:clamp(1.1rem,.4vw + 1rem,1.25rem);line-height:1.5;margin-top:.9rem}
-.lead b{color:var(--ink)}
+h1{font-size:clamp(2.5rem,4.4vw + 1rem,3.8rem);margin-top:.7rem}
+h2{font-size:clamp(1.55rem,1.6vw + 1.05rem,2.1rem)}
+.lead{color:var(--ink-2);font-size:clamp(1.12rem,.4vw + 1.02rem,1.28rem);line-height:1.5;margin-top:.8rem}
+.lead b{color:var(--ink);font-weight:700}
 
 section{padding-block:clamp(12px,2.4vw,20px)}
 .play-head{margin:1rem 0 .9rem;font-weight:700;font-size:clamp(1.08rem,.6vw + .98rem,1.25rem);text-align:center}
-.player{border-radius:var(--radius-lg);overflow:hidden;background:#2b2530;border:1px solid var(--line);
-  box-shadow:0 22px 46px -22px rgba(120,60,60,.5)}
+.player{border-radius:var(--radius-lg);overflow:hidden;background:#16304f;border:6px solid #fff;
+  box-shadow:0 0 0 2px var(--gold),0 22px 46px -22px rgba(20,70,120,.6)}
 .player-ratio{position:relative;padding-top:56.25%}
 .player-ratio iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .player-note{margin-top:.9rem;font-size:.96rem;color:var(--ink-soft);text-align:center}
-.player-note a{color:var(--coral-ink);font-weight:600;word-break:break-all}
+.player-note a{color:var(--gold-ink);font-weight:600;word-break:break-all}
 
-/* карточки теста */
-.steps-h{margin-top:1.4rem}
-.st{display:grid;grid-template-columns:1fr;gap:.6rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);
-  box-shadow:var(--shadow-card);padding:clamp(18px,3vw,28px);margin-top:18px}
-.st .num{display:flex;align-items:center;gap:.7rem;font-family:var(--f-display);font-weight:600;text-transform:uppercase;letter-spacing:.12em;
-  font-size:.95rem;color:var(--ink-soft)}
-.st .num b{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;font-weight:700;letter-spacing:0;color:#fff;
-  background:linear-gradient(135deg,var(--coral-1),var(--coral-2));box-shadow:0 8px 16px -8px rgba(230,90,100,.8)}
-.st .pic{width:100%;max-width:340px;margin:.2rem auto 0}
-.st .pic.wide{max-width:420px}
-.st p{font-size:clamp(1.15rem,.5vw + 1.05rem,1.3rem);line-height:1.5;color:var(--ink)}
-.st p b{color:var(--coral-ink);font-weight:800}
-@media(min-width:720px){
-  .st{grid-template-columns:300px 1fr;column-gap:28px;align-items:center}
-  .st .num{grid-column:1/-1}
-  .st .pic,.st .pic.wide{max-width:none;margin:0}
-}
-.balls{list-style:none;display:grid;gap:12px;margin-top:.4rem}
-.balls li{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center;background:#fff8f6;border:1px solid var(--line);border-radius:var(--radius-md);padding:10px 14px 10px 10px}
-.balls .ic{position:relative}
-.balls .ic img{width:112px}
-.balls .n{position:absolute;left:-4px;top:-6px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
-  font-family:var(--f-display);font-weight:700;font-size:1.35rem;color:#fff;box-shadow:0 6px 12px -6px rgba(0,0,0,.45)}
-.n1{background:#1d8ecb}.n2{background:#e08a1e}.n3{background:var(--coral)}
-.balls p{font-size:clamp(1.08rem,.4vw + 1rem,1.2rem);line-height:1.4}
-.balls p b{display:block;color:var(--ink);font-weight:800}
-.st.st3{grid-template-columns:1fr}
-@media(max-width:420px){.balls li{grid-template-columns:86px 1fr;gap:12px;padding:10px 12px 10px 8px}.balls .ic img{width:86px}.balls .n{width:36px;height:36px;font-size:1.2rem}}
-.st.st3 .num{grid-column:auto}
+/* карточки зон */
+.z{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-card);
+  padding:clamp(18px,3vw,28px);margin-top:18px}
+.z-h{display:flex;align-items:center;gap:.8rem}
+.z-h b{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:1.6rem;
+  color:var(--ink);background:linear-gradient(135deg,#f6dc93,#e2b54c);box-shadow:0 8px 16px -8px rgba(160,110,20,.7)}
+.z-h h2{font-size:clamp(1.6rem,1.4vw + 1.2rem,2rem)}
+.z>p{margin-top:.8rem;font-size:clamp(1.12rem,.5vw + 1.02rem,1.26rem);line-height:1.5;color:var(--ink)}
+.sc{list-style:none;display:grid;gap:10px;margin-top:1rem}
+.sc li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;background:var(--soft);border:1px solid var(--line);
+  border-radius:var(--radius-md);padding:10px 14px 10px 10px;font-size:clamp(1.06rem,.4vw + .98rem,1.16rem);line-height:1.4}
+.sc .n{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:1.35rem;color:#fff;
+  box-shadow:0 6px 12px -6px rgba(0,0,0,.4)}
+.n1{background:#1d8ecb}.n2{background:#c9962a}.n3{background:#16304f}
 
-.next{margin-top:24px;background:linear-gradient(162deg,#fff,#fff4f2);border:1px solid var(--line);
-  border-left:5px solid var(--coral);border-radius:var(--radius-lg);box-shadow:var(--shadow-card);
-  padding:clamp(20px,3.2vw,30px);display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center}
-.next .em{font-size:2rem;line-height:1}
+/* сумма и итоги */
+.sum{margin-top:28px;text-align:center}
+.sum p{margin-top:.5rem;color:var(--ink-2);font-size:clamp(1.08rem,.4vw + 1rem,1.2rem)}
+.res{display:grid;gap:12px;margin-top:18px}
+.res details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-md);box-shadow:var(--shadow-card);overflow:hidden}
+.res summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;
+  font-family:var(--f-display);font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:1.3rem;color:var(--ink)}
+.res summary::-webkit-details-marker{display:none}
+.res summary .pts{flex:none;min-width:86px;padding:.25em .6em;border-radius:999px;text-align:center;color:#fff;font-size:1.15rem}
+.res summary .go{margin-left:auto;font-family:var(--f-body);font-weight:600;text-transform:none;letter-spacing:0;font-size:.95rem;color:var(--ink-soft);white-space:nowrap}
+.res summary .go::after{content:'';display:inline-block;width:.55em;height:.55em;margin-left:.45em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-.2em) rotate(45deg);transition:transform .2s}
+.res details[open] summary .go::after{transform:translateY(.05em) rotate(-135deg)}
+.res details[open] summary .go .t1,.res details:not([open]) summary .go .t2{display:none}
+.r1 .pts{background:#1d8ecb}.r2 .pts{background:#c9962a}.r3 .pts{background:#16304f}
+.res .body{padding:2px 20px 20px;border-top:1px solid var(--line);margin-inline:0}
+.res .body h3{margin-top:14px;font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(1.3rem,1vw + 1rem,1.6rem);line-height:1.15;color:var(--ink)}
+.res .body p{margin-top:.6rem;font-size:clamp(1.08rem,.4vw + 1rem,1.2rem);line-height:1.55;color:var(--ink)}
+@media(max-width:400px){.res summary{gap:10px;padding:12px 14px;font-size:1.15rem}.res summary .pts{min-width:76px;font-size:1.05rem}.res summary .go{font-size:.88rem}}
+
+.next{margin-top:24px;background:linear-gradient(162deg,#fff,#f3f8fd);border:1px solid var(--line);
+  border-left:5px solid var(--gold);border-radius:var(--radius-lg);box-shadow:var(--shadow-card);
+  padding:clamp(20px,3.2vw,30px)}
 .next p{color:var(--ink);font-size:clamp(1.15rem,.5vw + 1.05rem,1.3rem);line-height:1.5;font-weight:600}
 
 footer{padding:36px 0 44px;text-align:center;font-size:.9rem;color:var(--ink-soft)}
 footer .brand{display:block;margin-bottom:.35rem}
-footer a{color:var(--coral-ink)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+footer a{color:var(--gold-ink)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.res summary .go::after{transition:none}}
 </style>
 </head>
 <body>
@@ -141,9 +144,9 @@ footer a{color:var(--coral-ink)}
 
 <main>
   <header class="hero wrap">
-    <div class="kicker">🎁 Подарок · 3 минуты</div>
-    <h1>Тест на себе <span class="accent">за 3 минуты</span></h1>
-    <p class="lead">Понадобятся только <b>ваши руки и&nbsp;зеркало</b>.</p>
+    <div class="kicker">🎁 Ваш подарок</div>
+    <h1>Тест на себе</h1>
+    <p class="lead">Три зоны: шея, овал и&nbsp;зона под глазами. Понадобятся только <b>ваши руки</b>.</p>
   </header>
 
   <!-- ▼ ВИДЕО ТЕСТА: вписать id из Kinescope между кавычками — блок с плеером появится сам. Пусто — блока нет. -->
@@ -154,94 +157,72 @@ footer a{color:var(--coral-ink)}
     <p class="player-note">Если плеер не работает, откройте видео по ссылке 👉🏻 <a id="vlink" href="#" target="_blank" rel="noopener"></a></p>
   </section>
   <script>(function(){var id=(KINESCOPE_ID||'').replace(/[^A-Za-z0-9_-]/g,'');if(!id)return;
-    var f=document.createElement('iframe');f.src='https://kinescope.io/embed/'+id;f.title='Тест на себе за 3 минуты — Face Studio';
+    var f=document.createElement('iframe');f.src='https://kinescope.io/embed/'+id;f.title='Тест на себе — Face Studio';
     f.allow='autoplay; fullscreen; picture-in-picture; encrypted-media';f.allowFullscreen=true;
     document.getElementById('player').appendChild(f);
     var a=document.getElementById('vlink');a.href='https://kinescope.io/'+id;a.textContent='kinescope.io/'+id;
     document.getElementById('video').hidden=false;})();</script>
 
-  <section class="wrap" aria-label="Тест по шагам">
-    <div class="st">
-      <div class="num"><b>1</b>Шаг 1 из 4</div>
-      <div class="pic"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none" stroke="#3b3440" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-<defs><clipPath id="cp"><circle cx="300" cy="300" r="262"/></clipPath></defs><circle cx="300" cy="300" r="262" fill="#fde6e4" stroke="none"/><g clip-path="url(#cp)"><path d="M298 108 C228 106 180 150 172 226 C166 284 178 330 172 380 C168 414 154 438 140 456 C170 470 206 466 226 448 C236 438 242 428 246 418
- L354 418 C358 428 364 438 374 448 C394 466 430 470 460 456 C446 438 432 414 428 380 C422 330 434 284 428 226 C420 150 372 106 298 108 Z" fill="#f6cccc"/><path d="M266 398 C268 432 264 462 254 492 L346 492 C336 462 332 432 334 398 Z" fill="#fff" stroke="none"/>
-<path d="M266 398 C268 432 264 462 254 492"/><path d="M334 398 C332 432 336 462 346 492"/>
-<path d="M254 492 C216 506 170 516 128 556 L128 600 L472 600 L472 556 C430 516 384 506 346 492 Z" fill="#fff" stroke="none"/>
-<path d="M254 492 C216 506 170 516 128 556"/><path d="M346 492 C384 506 430 516 472 556"/>
-<path d="M226 520 C252 548 348 548 374 520" stroke-width="2.6"/><path d="M300 152 C358 152 398 194 400 254 C402 302 396 340 378 372 C358 406 332 426 300 428 C268 426 242 406 222 372 C204 340 198 302 200 254 C202 194 242 152 300 152 Z" fill="#fff"/><path d="M232 262 C248 250 270 249 286 257"/><path d="M314 257 C330 249 352 250 368 262"/>
-<path d="M238 293 C250 304 268 304 280 293"/><path d="M320 293 C332 304 350 304 362 293"/>
-<path d="M243 300 l-4 7 M252 304 l-2 7 M262 305 l0 7 M272 302 l2 7" stroke-width="2.4"/>
-<path d="M357 300 l4 7 M348 304 l2 7 M338 305 l0 7 M328 302 l-2 7" stroke-width="2.4"/>
-<path d="M300 268 C298 298 293 320 287 333 C293 340 303 341 312 335"/>
-<path d="M274 368 C286 360 294 361 300 365 C306 361 314 360 326 368"/>
-<path d="M276 369 C288 384 312 384 324 369"/><path d="M298 152 C276 176 246 194 210 200" stroke-width="3"/>
-<path d="M302 152 C334 160 372 178 392 214" stroke-width="3"/>
-<path d="M186 300 C184 340 186 380 170 420" stroke-width="2.4"/>
-<path d="M414 300 C416 340 414 380 430 420" stroke-width="2.4"/>
-<path d="M240 130 C222 146 206 168 198 196" stroke-width="2.4"/><g transform="translate(370 334) rotate(32) scale(0.9)">
-<path d="M-2 -18 C20 -36 60 -46 100 -48 C150 -50 200 -50 260 -46 L470 -42 L470 64 L260 66 C200 78 140 92 96 80 C60 70 24 46 -2 22 C-10 20 -8 8 4 8 C24 10 44 18 62 28 L72 -14 C48 -12 24 -6 2 2 C-8 0 -10 -14 -2 -18 Z" fill="#fff" stroke="none"/>
-<path d="M2 2 C-8 0 -10 -14 -2 -18 C20 -36 60 -46 100 -48 C150 -50 200 -50 260 -46 C330 -42 400 -42 470 -42"/>
-<path d="M2 2 C24 -6 48 -12 74 -14"/>
-<path d="M4 8 C-8 8 -10 20 -2 22 C24 46 60 70 96 80 C140 92 200 78 260 66 C330 60 400 62 470 64"/>
-<path d="M4 8 C24 10 44 18 60 27"/>
-<path d="M76 -14 C56 -12 52 6 68 10 C84 13 100 10 114 4" fill="#fff"/>
-<path d="M66 12 C52 17 54 33 70 35 C88 37 104 33 118 25" fill="#fff"/>
-<path d="M10 -26 C18 -31 27 -34 36 -35" stroke-width="2.6"/>
-<path d="M12 16 C20 18 27 21 33 25" stroke-width="2.6"/>
-<path d="M112 -44 C118 -38 120 -30 118 -22" stroke-width="2.4"/>
-</g></g><g stroke-width="3.2">
-<path d="M336 396 C354 403 378 403 396 394" stroke="#fff" stroke-width="10"/>
-<g stroke="#e8566b"><path d="M336 396 C354 403 378 403 396 394"/><path d="M336 396 l11 -5 M336 396 l8 9"/><path d="M396 394 l-11 -3 M396 394 l-5 10"/></g>
-</g>
-</svg></div>
-      <p>Возьмите кожу на&nbsp;щеке <b>двумя пальцами</b>&nbsp;— мягко, как щепотку соли. Чуть сдвиньте в&nbsp;сторону: <b>ездит она или нет?</b></p>
-    </div>
-
-    <div class="st">
-      <div class="num"><b>2</b>Шаг 2 из 4</div>
-      <div class="pic wide"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="-70 0 740 600" fill="none" stroke="#3b3440" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-<defs><clipPath id="cl"><circle cx="300" cy="300" r="262"/></clipPath></defs><circle cx="300" cy="300" r="262" fill="#fde6e4" stroke="none"/><g clip-path="url(#cl)"><path d="M298 108 C228 106 180 150 172 226 C166 284 178 330 172 380 C168 414 154 438 140 456 C170 470 206 466 226 448 C236 438 242 428 246 418
- L354 418 C358 428 364 438 374 448 C394 466 430 470 460 456 C446 438 432 414 428 380 C422 330 434 284 428 226 C420 150 372 106 298 108 Z" fill="#f6cccc"/><path d="M266 398 C268 432 264 462 254 492 L346 492 C336 462 332 432 334 398 Z" fill="#fff" stroke="none"/>
-<path d="M266 398 C268 432 264 462 254 492"/><path d="M334 398 C332 432 336 462 346 492"/>
-<path d="M254 492 C216 506 170 516 128 556 L128 600 L472 600 L472 556 C430 516 384 506 346 492 Z" fill="#fff" stroke="none"/>
-<path d="M254 492 C216 506 170 516 128 556"/><path d="M346 492 C384 506 430 516 472 556"/>
-<path d="M226 520 C252 548 348 548 374 520" stroke-width="2.6"/><path d="M300 152 C358 152 398 194 400 254 C402 302 396 340 378 372 C358 406 332 426 300 428 C268 426 242 406 222 372 C204 340 198 302 200 254 C202 194 242 152 300 152 Z" fill="#fff"/><path d="M232 262 C248 250 270 249 286 257"/><path d="M314 257 C330 249 352 250 368 262"/>
-<path d="M238 293 C250 304 268 304 280 293"/><path d="M320 293 C332 304 350 304 362 293"/>
-<path d="M243 300 l-4 7 M252 304 l-2 7 M262 305 l0 7 M272 302 l2 7" stroke-width="2.4"/>
-<path d="M357 300 l4 7 M348 304 l2 7 M338 305 l0 7 M328 302 l-2 7" stroke-width="2.4"/>
-<path d="M300 268 C298 298 293 320 287 333 C293 340 303 341 312 335"/>
-<path d="M274 368 C286 360 294 361 300 365 C306 361 314 360 326 368"/>
-<path d="M276 369 C288 384 312 384 324 369"/><path d="M298 152 C276 176 246 194 210 200" stroke-width="3"/>
-<path d="M302 152 C334 160 372 178 392 214" stroke-width="3"/>
-<path d="M186 300 C184 340 186 380 170 420" stroke-width="2.4"/>
-<path d="M414 300 C416 340 414 380 430 420" stroke-width="2.4"/>
-<path d="M240 130 C222 146 206 168 198 196" stroke-width="2.4"/></g><circle cx="364" cy="334" r="11" fill="#fff" stroke="#e8566b" stroke-width="3"/><path d="M358 334 l4 5 l8 -10" stroke="#e8566b" stroke-width="3"/><circle cx="300" cy="206" r="21" fill="#e8566b" fill-opacity=".18" stroke="none"/><circle cx="300" cy="206" r="10" fill="#e8566b" stroke="#fff" stroke-width="3.5"/><circle cx="294" cy="442" r="21" fill="#e8566b" fill-opacity=".18" stroke="none"/><circle cx="294" cy="442" r="10" fill="#e8566b" stroke="#fff" stroke-width="3.5"/><circle cx="336" cy="482" r="21" fill="#e8566b" fill-opacity=".18" stroke="none"/><circle cx="336" cy="482" r="10" fill="#e8566b" stroke="#fff" stroke-width="3.5"/><text x="300" y="168" text-anchor="middle" font-family="Golos Text, Segoe UI, sans-serif" font-weight="700" font-size="33" fill="#3b3440" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">лоб</text><path d="M280 446 C240 456 196 470 164 490" stroke="#e8566b" stroke-width="2.6"/><text x="150" y="500" text-anchor="end" font-family="Golos Text, Segoe UI, sans-serif" font-weight="700" font-size="33" fill="#3b3440" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">под</text><text x="150" y="536" text-anchor="end" font-family="Golos Text, Segoe UI, sans-serif" font-weight="700" font-size="33" fill="#3b3440" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">подбородком</text><path d="M352 486 C392 494 430 504 456 520" stroke="#e8566b" stroke-width="2.6"/><text x="464" y="528" text-anchor="start" font-family="Golos Text, Segoe UI, sans-serif" font-weight="700" font-size="33" fill="#3b3440" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">шея</text><text x="464" y="564" text-anchor="start" font-family="Golos Text, Segoe UI, sans-serif" font-weight="700" font-size="33" fill="#3b3440" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">сбоку</text>
-</svg></div>
-      <p>То&nbsp;же самое&nbsp;— <b>на&nbsp;лбу, под подбородком и&nbsp;сбоку на&nbsp;шее.</b></p>
-    </div>
-
-    <div class="st st3">
-      <div class="num"><b>3</b>Шаг 3 из 4</div>
-      <p>Поставьте себе балл в&nbsp;каждом месте:</p>
-      <ul class="balls">
-        <li><div class="ic"><span class="n n1">1</span><img src="icon-ball-1.svg" alt="" width="200" height="140"></div><p><b>собирается легко,</b> не&nbsp;больно</p></li>
-        <li><div class="ic"><span class="n n2">2</span><img src="icon-ball-2.svg" alt="" width="200" height="140"></div><p><b>собирается с&nbsp;трудом,</b> терпимо</p></li>
-        <li><div class="ic"><span class="n n3">3</span><img src="icon-ball-3.svg" alt="" width="200" height="140"></div><p><b>больно или кожу не&nbsp;ухватить,</b> будто приклеена</p></li>
+  <section class="wrap" aria-label="Три зоны">
+    <div class="z">
+      <div class="z-h"><b>1</b><h2>Шея</h2></div>
+      <p>Возьмите кожу прямо под ключицей в&nbsp;складочку, мягко оттяните от&nbsp;себя и&nbsp;прокатите до&nbsp;середины. Потом с&nbsp;другой стороны.</p>
+      <ul class="sc">
+        <li><span class="n n1">1</span><span>отходит легко, не&nbsp;больно</span></li>
+        <li><span class="n n2">2</span><span>с&nbsp;трудом</span></li>
+        <li><span class="n n3">3</span><span>больно или не&nbsp;отходит совсем</span></li>
       </ul>
     </div>
 
-    <div class="st">
-      <div class="num"><b>4</b>Шаг 4 из 4</div>
-      <div class="pic"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none" stroke="#3b3440" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="300" cy="300" r="262" fill="#fde6e4" stroke="none"/><g transform="rotate(-4 300 300)"><rect x="120" y="120" width="380" height="400" rx="26" fill="#fff"/><path d="M180 104 v34" stroke-width="6"/><circle cx="180" cy="140" r="7" fill="#fde6e4"/><path d="M240 104 v34" stroke-width="6"/><circle cx="240" cy="140" r="7" fill="#fde6e4"/><path d="M300 104 v34" stroke-width="6"/><circle cx="300" cy="140" r="7" fill="#fde6e4"/><path d="M360 104 v34" stroke-width="6"/><circle cx="360" cy="140" r="7" fill="#fde6e4"/><path d="M420 104 v34" stroke-width="6"/><circle cx="420" cy="140" r="7" fill="#fde6e4"/><path d="M470 104 v34" stroke-width="6"/><circle cx="470" cy="140" r="7" fill="#fde6e4"/><path d="M150 224 L470 224" stroke="#ecd6d4" stroke-width="2.4"/><text x="156" y="212" font-family="Marck Script, cursive" font-size="36" fill="#3b3440" stroke="none">щёки</text><text x="452" y="212" font-family="Marck Script, cursive" font-size="46" fill="#3b3440" stroke="none">2</text><path d="M150 294 L470 294" stroke="#ecd6d4" stroke-width="2.4"/><text x="156" y="282" font-family="Marck Script, cursive" font-size="36" fill="#3b3440" stroke="none">лоб</text><text x="452" y="282" font-family="Marck Script, cursive" font-size="46" fill="#3b3440" stroke="none">1</text><path d="M150 364 L470 364" stroke="#ecd6d4" stroke-width="2.4"/><text x="156" y="352" font-family="Marck Script, cursive" font-size="36" fill="#3b3440" stroke="none">под подбородком</text><text x="452" y="352" font-family="Marck Script, cursive" font-size="46" fill="#e8566b" stroke="none">3</text><ellipse cx="465" cy="339" rx="28" ry="25" stroke="#e8566b" stroke-width="3.4" transform="rotate(-8 465 339)"/><path d="M150 434 L470 434" stroke="#ecd6d4" stroke-width="2.4"/><text x="156" y="422" font-family="Marck Script, cursive" font-size="36" fill="#3b3440" stroke="none">шея сбоку</text><text x="452" y="422" font-family="Marck Script, cursive" font-size="46" fill="#3b3440" stroke="none">2</text></g><g transform="translate(40 50) rotate(38 470 430)"><rect x="452" y="300" width="36" height="200" rx="6" fill="#fff"/><path d="M452 330 h36" stroke-width="2.6"/><path d="M452 500 L470 548 L488 500" fill="#fff"/><path d="M463 530 L470 548 L477 530 Z" fill="#3b3440"/></g>
-</svg></div>
-      <p>Запишите свои баллы&nbsp;— <b>где у&nbsp;вас тройки.</b> На&nbsp;эфире покажу, что делать с&nbsp;вашей зоной, а&nbsp;после практики проверим баллы ещё раз.</p>
+    <div class="z">
+      <div class="z-h"><b>2</b><h2>Овал</h2></div>
+      <p>Наклоните голову в&nbsp;сторону, а&nbsp;подбородок чуть поверните в&nbsp;другую&nbsp;— сбоку на&nbsp;шее проявится мышца. Захватите её пальцами и&nbsp;разомните от&nbsp;места за&nbsp;ушком до&nbsp;ключицы. Потом с&nbsp;другой стороны.</p>
+      <ul class="sc">
+        <li><span class="n n1">1</span><span>мягкая, как пластилин, не&nbsp;больно</span></li>
+        <li><span class="n n2">2</span><span>есть плотные или чувствительные места</span></li>
+        <li><span class="n n3">3</span><span>очень плотная, болезненная или её не&nbsp;найти</span></li>
+      </ul>
+    </div>
+
+    <div class="z">
+      <div class="z-h"><b>3</b><h2>Под глазами</h2></div>
+      <p>Возьмите тонкую складочку кожи по&nbsp;косточке под глазом, мягко оттяните и&nbsp;чуть сдвиньте вдоль косточки. Пройдите от&nbsp;внутреннего уголка к&nbsp;внешнему и&nbsp;к&nbsp;виску. Потом с&nbsp;другой стороны.</p>
+      <ul class="sc">
+        <li><span class="n n1">1</span><span>двигается легко, не&nbsp;больно</span></li>
+        <li><span class="n n2">2</span><span>местами тяжело</span></li>
+        <li><span class="n n3">3</span><span>больно или кожа не&nbsp;отделяется</span></li>
+      </ul>
+    </div>
+
+    <div class="sum">
+      <h2>Сложите баллы</h2>
+    </div>
+    <div class="res">
+      <details class="r1">
+        <summary data-cta="itog-3-4"><span class="pts">3–4</span>балла<span class="go"><span class="t1">открыть</span><span class="t2">свернуть</span></span></summary>
+        <div class="body">
+          <h3>Ткани дышат свободно 💙</h3>
+          <p>Ткани мягкие и&nbsp;легко отделяются&nbsp;— так и&nbsp;должно быть. Главное теперь&nbsp;— сохранить эту лёгкость. На&nbsp;эфире расскажу, как это сделать, не&nbsp;тратя на&nbsp;лицо часы.</p>
+        </div>
+      </details>
+      <details class="r2">
+        <summary data-cta="itog-5-6"><span class="pts">5–6</span>баллов<span class="go"><span class="t1">открыть</span><span class="t2">свернуть</span></span></summary>
+        <div class="body">
+          <h3>Кое-где ткани уже залипают</h3>
+          <p>Отсюда утренние отёки, тяжесть к&nbsp;вечеру, тяжики на&nbsp;шее. Хорошая новость: на&nbsp;этом этапе лицо обычно хорошо откликается на&nbsp;мягкую работу. На&nbsp;эфире покажу, с&nbsp;чего начать и&nbsp;в&nbsp;каком порядке.</p>
+        </div>
+      </details>
+      <details class="r3">
+        <summary data-cta="itog-7-9"><span class="pts">7–9</span>баллов<span class="go"><span class="t1">открыть</span><span class="t2">свернуть</span></span></summary>
+        <div class="body">
+          <h3>Тканям сейчас тесно&nbsp;— и&nbsp;это решаемо</h3>
+          <p>Ткани сильно зажаты и&nbsp;пережимают сосуды: кровь приходит хуже, а&nbsp;лишняя вода не&nbsp;уходит. Не&nbsp;пугайтесь&nbsp;— это решаемо, если идти по&nbsp;порядку, снизу вверх. На&nbsp;эфире покажу, с&nbsp;чего начать именно вам.</p>
+        </div>
+      </details>
     </div>
 
     <div class="next">
-      <div class="em">💜</div>
-      <p>На&nbsp;эфире 5&nbsp;декабря в&nbsp;18:00 по&nbsp;Мск покажу, что делать с&nbsp;вашей зоной.</p>
+      <p>Запишите свою сумму. На&nbsp;эфире 5&nbsp;декабря в&nbsp;18:00 по&nbsp;Мск после практики проверим ещё раз 🌸</p>
     </div>
   </section>
 </main>
