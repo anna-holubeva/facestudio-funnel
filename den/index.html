@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Face Studio</title>
 <meta name="robots" content="noindex,nofollow">
-<!-- Повтор эфира 31.10 / 01.11, выбор дня из рассылки (TG-5, 27.10): ?cid=&sig=&d=sat|sun&ch=tg|vk.
-     Выбор пишется через club.facestudio.by/anketa/pv (t = den:sat|den:sun, cid) → trial_chain.py choices():
-     напоминания своего дня. Нажала оба — записаны оба. -->
+<!-- Показы эфира 12.12 / 13.12, выбор дня из рассылки (TG-5, 08.12; было — 31.10/01.11): ?cid=&sig=&d=sat|sun&ch=tg|vk.
+     Выбор пишется через club.facestudio.by/anketa/pv (t = den:sat|den:sun, cid) → trial_chain.py choices()
+     (только нажатия после cfg.den_since): напоминания своего дня. 09.12 Анна: «Оба дня» убрали — только сб/вс (нажала оба → группа Сб). Тексты — Запуск 8, раздел 5. -->
 <script>
 (function(){var U='https://club.facestudio.by/anketa/pv',q=new URLSearchParams(location.search);
-var d=q.get('d')==='sun'?'sun':'sat';
-try{var b=JSON.stringify({ev:'click',t:'den:'+d,h:location.hostname,p:location.pathname,r:document.referrer,
+var ds=[q.get('d')==='sun'?'sun':'sat'];
+ds.forEach(function(x){try{var b=JSON.stringify({ev:'click',t:'den:'+x,h:location.hostname,p:location.pathname,r:document.referrer,
 us:'',um:'',uc:'',cid:(q.get('cid')||'').replace(/\D/g,''),src:'',w:screen.width});
 if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:'text/plain'}))))
-fetch(U,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}catch(e){}})();
+fetch(U,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}catch(e){}});})();
 </script>
 <style>
   :root{color-scheme:light}
@@ -38,13 +38,13 @@ fetch(U,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}catch(e){}})();
 <body>
 <main class="box">
   <div class="em">💜</div>
-  <h1 id="h">Записала вас на субботу, 31 октября, 18:00 по Мск</h1>
-  <p>Ссылку на эфир пришлю в чат за 10 минут до начала.</p>
+  <h1>Спасибо, записала!</h1>
+  <p id="t">Жду вас <b>в субботу, 12 декабря, в 18:00 по Мск</b>. Накануне напомню.</p>
   <a class="btn" id="back" href="https://t.me/facestudio_club_bot">Вернуться в чат</a>
 </main>
 <script>
-(function(){var q=new URLSearchParams(location.search);
-if(q.get('d')==='sun')document.getElementById('h').textContent='Записала вас на воскресенье, 1 ноября, 10:00 по Мск';
+(function(){var q=new URLSearchParams(location.search),t=document.getElementById('t');
+if(q.get('d')==='sun')t.innerHTML='Жду вас <b>в воскресенье, 13 декабря, в 10:00 по Мск</b>. Накануне напомню.';
 if(q.get('ch')==='vk')document.getElementById('back').href='https://vk.me/club202385574';})();
 </script>
 </body>
