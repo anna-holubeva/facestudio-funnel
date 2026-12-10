@@ -45,7 +45,7 @@ fetch(U,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}catch(e){}});})();
 <script>
 (function(){var q=new URLSearchParams(location.search),t=document.getElementById('t');
 if(q.get('d')==='sun')t.innerHTML='Жду вас <b>в воскресенье, 13 декабря, в 10:00 по Мск</b>. Накануне напомню.';
-if(q.get('ch')==='vk')document.getElementById('back').href='https://vk.me/club202385574';})();
+if(q.get('ch')==='vk'||q.get('ch')==='0')/* 10.12: ch=0 — ВК из Salebot */document.getElementById('back').href='https://vk.me/club202385574';})();
 </script>
 </body>
 </html>
